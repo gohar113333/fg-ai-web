@@ -1,0 +1,6 @@
+{
+  "name": "fg-ai-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FG AI web chat — static frontend + Vercel serverless API proxy for OpenAI"
+}
